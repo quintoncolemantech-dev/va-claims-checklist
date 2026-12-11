@@ -1,0 +1,5 @@
+{
+  "name": "Sample Veteran (fictional)",
+  "claims": ["initial", "supplemental"],
+  "evidence": ["dd214", "current_diagnosis", "in_service_event", "decision_letter"]
+}
